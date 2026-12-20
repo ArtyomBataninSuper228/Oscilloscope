@@ -1,0 +1,51 @@
+{
+  "last_sch_text_sim_command": "",
+  "tabs": [
+    {
+      "analysis": "DC",
+      "commands": [
+        ".dc V3 -2 -700m 1m",
+        ".kicad adjustpaths",
+        ".save all",
+        ".probe alli",
+        ".probe allp"
+      ],
+      "dottedSecondary": true,
+      "legend": {
+        "x": 0,
+        "y": 0
+      },
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
+        {
+          "color": "rgb(55, 126, 184)",
+          "cursor1": {
+            "position": -1.2777324543243713,
+            "x_format": "3~V",
+            "y_format": "3~V"
+          },
+          "cursor2": {
+            "position": -1.2542123854873566,
+            "x_format": "3~V",
+            "y_format": "3~V"
+          },
+          "cursorD": {
+            "x_format": "3~V",
+            "y_format": "3~V"
+          },
+          "signal": "V(Net-_D1-K_)",
+          "trace_type": 2049
+        }
+      ]
+    }
+  ],
+  "user_defined_signals": [],
+  "version": 6
+}
